@@ -72,6 +72,17 @@ th{text-align:left;font-weight:400}
 td{text-align:right;white-space:nowrap}
 thead th,thead td{color:var(--muted)}
 tr.f th,tr.f td{font-weight:700;background:var(--surface)}
+.cmp{list-style:none;margin:16px 0 0;padding:0}
+.cmp li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;padding:12px 0;border-bottom:1px solid var(--border)}
+.cn{font-size:16px;font-weight:700}
+.cn small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.cv{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cv b{font-size:20px;font-weight:800}
+.cv span{display:block;font-size:13px;color:var(--muted)}
+.cmp li.top .cv b,.cmp li.top .cv span{color:var(--accent);font-weight:800}
+.cp{grid-column:1/-1;font-size:13px;color:var(--muted);margin-top:4px;font-variant-numeric:tabular-nums}
+.risk th small{display:block;color:var(--muted);font-size:13px}
+td.neg{color:var(--down);font-weight:800}
 .src{font-size:13px;color:var(--muted);padding-left:18px;overflow-wrap:anywhere}
 .small{font-size:13px;color:var(--muted);margin:8px 0 0}
 @media(max-width:420px){.kpi b{font-size:22px}.compare b{font-size:18px}h1{font-size:24px}}
@@ -104,6 +115,36 @@ tr.f th,tr.f td{font-weight:700;background:var(--surface)}
   <div class="me"><span>학교 전체</span><b>+18.7%</b></div>
   <div><span>그 외 학과</span><b>+21.5%</b></div>
 </div>
+
+<h2>같은 계열 학과 비교</h2>
+<p class="sub">2027 수시2차 주간 정원내 경쟁률 · 12개 계열 중 3개에서 부울경 1위</p>
+<ul class="cmp"><li class=""><div class="cn">치위생<small>치위생과</small></div><div class="cv"><b>101.50</b><span>2위 / 4</span></div><div class="cp">부산보건대 133.50 · 울산과학대 64.75 · 춘해보건대 44.80</div></li><li class="top"><div class="cn">전기<small>전기공학과</small></div><div class="cv"><b>62.50</b><span>1위</span></div><div class="cp">울산과학대 54.54 · 동의과학대 42.20 · 거제대 25.00</div></li><li class=""><div class="cn">기계<small>기계과</small></div><div class="cv"><b>51.00</b><span>2위 / 4</span></div><div class="cp">울산과학대 55.85 · 동의과학대 30.67 · 거제대 24.50</div></li><li class="top"><div class="cn">경찰<small>경찰행정과</small></div><div class="cv"><b>47.50</b><span>1위</span></div><div class="cp">동의과학대 33.25</div></li><li class="top"><div class="cn">간호<small>간호학과</small></div><div class="cv"><b>44.58</b><span>1위</span></div><div class="cp">부산보건대 29.51 · 춘해보건대 29.09 · 동의과학대 28.61 · 울산과학대 23.10 · 거제대 20.11</div></li><li class=""><div class="cn">K-뷰티<small>K-뷰티과</small></div><div class="cv"><b>33.50</b><span>2위 / 3</span></div><div class="cp">동의과학대 37.00 · 부산보건대 23.80</div></li><li class=""><div class="cn">유아교육<small>유아교육과</small></div><div class="cv"><b>31.00</b><span>2위 / 5</span></div><div class="cp">울산과학대 46.00 · 동의과학대 25.67 · 부산보건대 23.50 · 거제대 17.50</div></li><li class=""><div class="cn">사회복지<small>사회복지과</small></div><div class="cv"><b>29.50</b><span>3위 / 5</span></div><div class="cp">울산과학대 45.00 · 부산보건대 31.50 · 동의과학대 22.75 · 거제대 14.50</div></li><li class=""><div class="cn">컴퓨터·미디어<small>컴퓨터·디지털미디어과</small></div><div class="cv"><b>28.00</b><span>3위 / 4</span></div><div class="cp">울산과학대 56.50 · 울산과학대 48.50 · 부산보건대 13.67</div></li><li class=""><div class="cn">조리·제과<small>바리스타&amp;디저트창업과</small></div><div class="cv"><b>26.00</b><span>2위 / 5</span></div><div class="cp">울산과학대 46.50 · 동의과학대 26.00 · 부산보건대 21.00 · 거제대 16.00</div></li><li class=""><div class="cn">재활·스포츠<small>재활운동건강과</small></div><div class="cv"><b>25.80</b><span>3위 / 4</span></div><div class="cp">울산과학대 45.00 · 부산보건대 28.25 · 동의과학대 15.86</div></li><li class=""><div class="cn">반려동물<small>펫&amp;헤어뷰티과</small></div><div class="cv"><b>22.00</b><span>3위 / 3</span></div><div class="cp">울산과학대 67.00 · 부산보건대 23.50</div></li></ul>
+<p class="small">비교 대학 값: 동의과학·거제 입학처 표, 부산보건 경쟁률×모집인원 계산, 울산과학 입학처 공지(11/26 10시), 춘해보건 보도</p>
+
+<h2>수시 1·2차 합계</h2>
+<p class="sub">정원내 지원자 · 수시1차도 같은 게시판 최종 수치</p>
+<div class="scroll"><table>
+  <thead><tr><th>구분</th><td>2026</td><td>2027</td><td>증감</td><td>증감률</td></tr></thead>
+  <tbody><tr class=""><th>수시1차</th><td>4,146</td><td>4,695</td><td>+549</td><td>+13.2%</td></tr><tr class=""><th>수시2차</th><td>2,019</td><td>2,397</td><td>+378</td><td>+18.7%</td></tr><tr class="f"><th>수시 합계</th><td>6,165</td><td>7,092</td><td>+927</td><td>+15.0%</td></tr></tbody>
+</table></div>
+<div class="compare">
+  <div><span>광고 5개 학과</span><b>-1.4%</b></div>
+  <div class="me"><span>수시 전체</span><b>+15.0%</b></div>
+  <div><span>그 외 학과</span><b>+18.7%</b></div>
+</div>
+<div class="scroll"><table>
+  <thead><tr><th>광고 학과 지원자 증감</th><td>1차</td><td>2차</td><td>합계</td></tr></thead>
+  <tbody><tr><th>플로리스트과</th><td>+15</td><td>+26</td><td class=""><b>+41</b></td></tr><tr><th>안경광학과</th><td>+19</td><td>-4</td><td class=""><b>+15</b></td></tr><tr><th>치위생과</th><td>-6</td><td>+6</td><td class=""><b>+0</b></td></tr><tr><th>치기공학과</th><td>-18</td><td>+2</td><td class="neg"><b>-16</b></td></tr><tr><th>장례행정복지과</th><td>-58</td><td>+2</td><td class="neg"><b>-56</b></td></tr></tbody>
+</table></div>
+<p class="small">수시 전체로 보면 학교 지원자는 늘었고, 광고 5개 학과는 장례행정복지과(1차 -58명) 감소로 합계가 전년 수준입니다.</p>
+
+<h2>충원 주의 전형</h2>
+<p class="sub">2027 수시2차 정원내 전형 78칸 중 경쟁률 2 : 1 이하 11칸 — 11칸이 야간</p>
+<div class="scroll"><table class="risk">
+  <thead><tr><th>학과 · 전형</th><td>모집</td><td>지원</td><td>경쟁률</td></tr></thead>
+  <tbody><tr class=""><th>노인보건복지과<small>야간 일반전형</small></th><td>4</td><td>3</td><td class="neg">0.75</td></tr><tr class=""><th>건설디자인과<small>야간 일반고</small></th><td>1</td><td>1</td><td class="">1.00</td></tr><tr class=""><th>바리스타&amp;디저트창업과<small>야간 일반고</small></th><td>2</td><td>2</td><td class="">1.00</td></tr><tr class=""><th>바리스타&amp;디저트창업과<small>야간 특성화고</small></th><td>1</td><td>1</td><td class="">1.00</td></tr><tr class=""><th>자동차과<small>야간 특성화고</small></th><td>1</td><td>1</td><td class="">1.00</td></tr><tr class="f"><th>플로리스트과<small>야간 일반고</small></th><td>6</td><td>6</td><td class="">1.00</td></tr><tr class="f"><th>플로리스트과<small>야간 특성화고</small></th><td>5</td><td>7</td><td class="">1.40</td></tr><tr class="f"><th>장례행정복지과<small>야간 특성화고</small></th><td>4</td><td>7</td><td class="">1.75</td></tr><tr class=""><th>생활조형디자인과<small>야간 일반고</small></th><td>1</td><td>2</td><td class="">2.00</td></tr><tr class=""><th>생활조형디자인과<small>야간 특성화고</small></th><td>1</td><td>2</td><td class="">2.00</td></tr><tr class=""><th>시니어연기모델과<small>야간 일반전형</small></th><td>2</td><td>4</td><td class="">2.00</td></tr></tbody>
+</table></div>
+<p class="small">복수 지원과 미등록을 감안하면 이 칸들은 추가모집·정시로 넘어갈 가능성이 큽니다. 굵은 줄 = 광고 학과</p>
 
 <h2>자세히</h2>
 <details>
