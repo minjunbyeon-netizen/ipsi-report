@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>스마트팜치유산업과 모집 진단</title>
+</head><body>
+<style>
+/* VOICE work — 산학협력단·사업단 담당자가 휴대폰으로 읽는 진단 보고
+   IDEA 같은 계열 학과들의 경쟁률을 '누구를 뽑는가' 세 묶음으로 나란히 세운 진단표
+   PICTURE 묶음별 경쟁률 막대(청년·성인·계약) — 우리 학과만 강조
+   COLOUR 흰 바탕, 진한 잉크, 남색(AI캐릭터·기준), 적색(스마트팜), 회색 막대
+   TYPE Pretendard(시스템 대체) 한 가지
+   LAYOUT 휴대폰: 결론 → 숫자 3개 → 정원 대비 → 계열 비교 → 학교 안 신호 → 원인 → 검토 방향 → 출처 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121519);--fg:light-dark(#15181d,#e9ecf0);--muted:light-dark(#5f6672,#9ba3ae);--border:light-dark(#e2e5ea,#2a2f37);--accent:light-dark(#1d4fa3,#79a3ec);--accent-2:light-dark(#c3ccd9,#3d4652);--surface:light-dark(#f4f6f9,#1a1e24);--down:light-dark(#b4372f,#ec8a82)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--fg);font:400 15px/1.6 Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.02em;overflow-x:clip;margin:0}
+main{max-width:720px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:28px;font-weight:800;line-height:1.3;letter-spacing:-0.02em;margin:0 0 8px}
+h2{font-size:20px;font-weight:800;line-height:1.35;letter-spacing:-0.02em;margin:48px 0 4px}
+h3{font-size:16px;font-weight:800;margin:0 0 8px}
+.sub{color:var(--muted);font-size:13px;margin:0}
+.lead{font-size:18px;margin:16px 0 0}
+.lead b{color:var(--down)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:24px}
+.kpi div{border:1px solid var(--border);border-radius:12px;padding:16px 12px}
+.kpi div.me{border-color:var(--down)}
+.kpi span{display:block;color:var(--muted);font-size:13px}
+.kpi b{display:block;font-size:28px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi div.me b{color:var(--down)}
+.kpi small{display:block;font-size:13px;color:var(--muted)}
+.box{border:1px solid var(--border);border-radius:12px;padding:16px;margin-top:16px}
+.grp+.grp{margin-top:20px}
+.b{padding:6px 0}
+.bh{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.bn{font-size:14px}
+.bn small{display:block;color:var(--muted);font-size:13px}
+.bv{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bt{height:12px;margin-top:4px;background:var(--surface);border-radius:0 4px 4px 0}
+.bt i{display:block;height:100%;background:var(--accent-2);border-radius:0 4px 4px 0}
+.b.ai .bt i{background:var(--accent)}
+.b.ai .bn,.b.ai .bv{color:var(--accent);font-weight:800}
+.b.me .bt i{background:var(--down)}
+.b.me .bn,.b.me .bv{color:var(--down);font-weight:800}
+.b.over .bt i{border-radius:0}
+.note{background:var(--surface);border-radius:12px;padding:16px;margin-top:16px}
+.note p{margin:0}
+.note p+p{margin-top:8px}
+ol.why{margin:16px 0 0;padding-left:20px}
+ol.why li{margin-top:12px}
+ol.why b{display:block;font-size:16px}
+.small{font-size:13px;color:var(--muted);margin:8px 0 0}
+.src{font-size:13px;color:var(--muted);padding-left:18px;overflow-wrap:anywhere}
+@media(max-width:420px){.kpi b{font-size:22px}h1{font-size:24px}}
+</style>
+<main>
+<h1>스마트팜치유산업과 모집 부진,<br>광고보다 모집 구조의 영향</h1>
+<p class="sub">부산과학기술대학교 산학협력단 · 조기취업형 계약학과 · 2026년 11월 27일 정리</p>
+<p class="lead">정원 25명에 수시 누적 <b>8명</b>(2026년 11월 23일 오전 기준). 같은 조건의 AI캐릭터디자인과는 43명입니다. 다른 학교도 성인·계약 전형의 스마트팜은 1 : 1 안팎이라, 원인은 학과 설계 쪽에 있습니다.</p>
+
+<div class="kpi">
+  <div class="me"><span>스마트팜 정원 대비</span><b>32%</b><small>1차 5 · 2차 3명</small></div>
+  <div><span>AI캐릭터 정원 대비</span><b>172%</b><small>같은 계약학과</small></div>
+  <div><span>계약학과 전국 충원율</span><b>55%</b><small>2026 전문대 평균</small></div>
+</div>
+
+<h2>같은 제도, 다른 결과</h2>
+<p class="sub">정원 대비 지원 · 수시 1차 최종 + 2차 접수분</p>
+<div class="box"><div class="b ai"><div class="bh"><span class="bn">AI캐릭터디자인과<small>43명 / 정원 25명</small></span><span class="bv">172%</span></div><div class="bt"><i style="width:86.0%"></i></div></div><div class="b me"><div class="bh"><span class="bn">스마트팜치유산업과<small>8명 / 정원 25명</small></span><span class="bv">32%</span></div><div class="bt"><i style="width:16.0%"></i></div></div></div>
+
+<h2>다른 학교 스마트팜 계열</h2>
+<p class="sub">학과·전형 경쟁률(지원 ÷ 모집) · 막대 눈금 0~8 : 1</p>
+<div class="box"><section class="grp"><h3>청년 · 정원내</h3><div class="b  over"><div class="bh"><span class="bn">전북대 스마트팜학과(4년제)<small>2026 전체</small></span><span class="bv">16.30</span></div><div class="bt"><i style="width:100.0%"></i></div></div><div class="b "><div class="bh"><span class="bn">한국농수산대 원예환경시스템(스마트팜)<small>2027 수시1차 일반</small></span><span class="bv">6.47</span></div><div class="bt"><i style="width:80.9%"></i></div></div><div class="b "><div class="bh"><span class="bn">연암대 스마트원예계열<small>2027 수시1차 일반</small></span><span class="bv">3.76</span></div><div class="bt"><i style="width:47.0%"></i></div></div><div class="b "><div class="bh"><span class="bn">충남도립대 스마트농생명학과<small>2027 수시1차 일반</small></span><span class="bv">3.14</span></div><div class="bt"><i style="width:39.2%"></i></div></div><div class="b "><div class="bh"><span class="bn">대전과기대 원예치유조경학과<small>2027 수시1차 일반</small></span><span class="bv">2.29</span></div><div class="bt"><i style="width:28.6%"></i></div></div></section><section class="grp"><h3>성인 · 야간</h3><div class="b "><div class="bh"><span class="bn">부산경상대 스마트팜도시농업과(야)<small>2026 수시2차</small></span><span class="bv">1.20</span></div><div class="bt"><i style="width:15.0%"></i></div></div><div class="b "><div class="bh"><span class="bn">부산경상대 스마트팜도시농업과(야)<small>2026 수시1차</small></span><span class="bv">1.12</span></div><div class="bt"><i style="width:14.0%"></i></div></div><div class="b "><div class="bh"><span class="bn">군장대 스마트원예조경과(야)<small>2026 수시1차</small></span><span class="bv">1.10</span></div><div class="bt"><i style="width:13.8%"></i></div></div><div class="b "><div class="bh"><span class="bn">세경대 스마트팜과<small>2026 수시1차</small></span><span class="bv">0.80</span></div><div class="bt"><i style="width:10.0%"></i></div></div><div class="b "><div class="bh"><span class="bn">연암대 스마트원예 경력자전형<small>2027 수시1차</small></span><span class="bv">0.53</span></div><div class="bt"><i style="width:6.6%"></i></div></div><div class="b "><div class="bh"><span class="bn">송호대 스마트팜융합학부(야)<small>2026 수시1차</small></span><span class="bv">0.17</span></div><div class="bt"><i style="width:2.1%"></i></div></div></section><section class="grp"><h3>계약학과</h3><div class="b ai"><div class="bh"><span class="bn">부산과기대 AI캐릭터디자인과<small>수시 누적(2026년 11월 23일 오전)</small></span><span class="bv">1.72</span></div><div class="bt"><i style="width:21.5%"></i></div></div><div class="b "><div class="bh"><span class="bn">명지전문대 AI 계약학과<small>2027 수시1차</small></span><span class="bv">0.89</span></div><div class="bt"><i style="width:11.1%"></i></div></div><div class="b "><div class="bh"><span class="bn">충남도립대 첨단기술융합학부<small>2027 수시1차</small></span><span class="bv">0.58</span></div><div class="bt"><i style="width:7.2%"></i></div></div><div class="b me"><div class="bh"><span class="bn">부산과기대 스마트팜치유산업과<small>수시 누적(2026년 11월 23일 오전)</small></span><span class="bv">0.32</span></div><div class="bt"><i style="width:4.0%"></i></div></div></section></div>
+<div class="note">
+  <p>고교 졸업생을 뽑는 정원내 전형은 <b>2.3~6.5 : 1</b>로 지원자가 옵니다.</p>
+  <p>성인·야간 전형은 <b>0.17~1.20 : 1</b>로, 부산경상대 같은 학과도 겨우 채웁니다.</p>
+  <p>우리 학과 0.32 : 1은 성인·야간 묶음보다도 낮습니다.</p>
+</div>
+
+<h2>학교 안에서도 같은 신호</h2>
+<p class="sub">수시 1·2차 정원내 지원자 증가율 · 2026 → 2027</p>
+<div class="box"><div class="b "><div class="bh"><span class="bn">복지·성인 학과 10곳<small>1,169 → 1,662명</small></span><span class="bv">+42.2%</span></div><div class="bt"><i style="width:100.0%"></i></div></div><div class="b ai"><div class="bh"><span class="bn">학교 전체<small>6,165 → 7,092명</small></span><span class="bv">+15.0%</span></div><div class="bt"><i style="width:35.7%"></i></div></div><div class="b me"><div class="bh"><span class="bn">스마트농업치유복지과<small>92 → 102명</small></span><span class="bv">+10.9%</span></div><div class="bt"><i style="width:25.8%"></i></div></div></div>
+<p class="small">만학도 지원이 크게 는 해에도 '농업' 주제의 일반 학과는 따라가지 못했습니다.</p>
+
+<h2>원인 정리</h2>
+<ol class="why">
+  <li><b>모집 대상</b>4060 성인 대상이라 AI캐릭터처럼 협약 고등학교 같은 학생 공급 통로가 없습니다.</li>
+  <li><b>제도와 기대의 차이</b>계약학과는 '협약기업 채용 확정'이 핵심인데, 성인 지원자가 찾는 것은 귀농·치유·제2의 일에 가깝습니다.</li>
+  <li><b>계약학과 자체의 어려움</b>전국 전문대 계약학과 충원율이 55%입니다. 기업 채용 약정 부담과 중소기업 기피가 꼽힙니다.</li>
+</ol>
+<p class="small">2번은 자료에서 끌어낸 판단이며, 지원자 동기를 직접 조사한 자료는 아닙니다.</p>
+
+<h2>검토 방향</h2>
+<div class="note">
+  <p><b>모집 대상 넓히기</b> — 청년·특성화고·귀농 희망 청년까지 대상에 넣습니다.</p>
+  <p><b>성인은 다른 과정으로</b> — 성인 수요는 계약학과 대신 일반 성인 과정(스마트농업치유복지과 등)으로 연결합니다.</p>
+  <p><b>정원 조정</b> — 현재 수요에 맞춰 모집 인원을 다시 정합니다.</p>
+</div>
+
+<h2>출처</h2>
+<ul class="src"><li>사업단 지원 현황(2026. 10. 15.) · 사업단 공유 접수 현황(2026년 11월 23일 오전)</li><li>연암대·한국농수산대 2027 수시1차 — addon.jinhakapply.com (Ratio41100351 · Ratio41700211)</li><li>충남도립대 — cnsu.ac.kr 입학 경쟁률 · 대전과기대 — ipsi.dst.ac.kr</li><li>부산경상대·군장대·세경대 — cutoff.co.kr 학과별 입결(학교 공시 재가공)</li><li>송호대 — ipsinaban.kr · 전북대 — collegeverse.org(대학알리미 재가공) · 명지전문대 — ipsion.kr</li><li>계약학과 충원율 55% — 한국경제 2026-11-02(hankyung.com/article/202611029049h)</li><li>부산과기대 학과 지원 — 입학처 지원률 현황(최종) 수시1차 no=34·36, 수시2차 no=35·37</li></ul>
+<p class="small">수시2차는 마감 전 접수 현황이라 최종 인원이 들어오면 바뀝니다.</p>
+</main>
+</body></html>
