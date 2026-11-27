@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>부산과기대 수시2차 결과</title>
+</head><body>
+<style>
+/* VOICE work — 회사 과장님이 휴대폰으로 읽는 결과 보고
+   IDEA 입시 결과 게시판의 학교별 순위표를 한 장으로
+   PICTURE 학교별 2027 경쟁률 순위 막대 + 지역 평균선, 우리 학교만 강조
+   COLOUR 흰 바탕, 진한 잉크, 학교 남색 하나, 회색 막대, 감소만 적색
+   TYPE Pretendard(시스템 대체) 한 가지, 굵기 대비
+   LAYOUT 휴대폰: 결론 → 숫자 3개 → 순위표 → 광고 학과 → 접힌 상세. 노트북도 같은 한 줄 흐름 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121519);--fg:light-dark(#15181d,#e9ecf0);--muted:light-dark(#5f6672,#9ba3ae);--border:light-dark(#e2e5ea,#2a2f37);--accent:light-dark(#1d4fa3,#79a3ec);--accent-2:light-dark(#c3ccd9,#3d4652);--surface:light-dark(#f4f6f9,#1a1e24);--down:light-dark(#b4372f,#ec8a82)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--fg);font:400 15px/1.6 Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:-0.02em;overflow-x:clip;margin:0}
+main{max-width:720px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:28px;font-weight:800;line-height:1.3;letter-spacing:-0.02em;margin:0 0 8px}
+h2{font-size:20px;font-weight:800;line-height:1.35;letter-spacing:-0.02em;margin:48px 0 4px}
+.sub{color:var(--muted);font-size:13px;margin:0}
+.lead{font-size:18px;margin:16px 0 0}
+.lead b{color:var(--accent)}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:24px}
+.kpi div{border:1px solid var(--border);border-radius:12px;padding:16px 12px}
+.kpi div:first-child{border-color:var(--accent)}
+.kpi span{display:block;color:var(--muted);font-size:13px}
+.kpi b{display:block;font-size:28px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi small{display:block;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rank{list-style:none;margin:16px 0 0;padding:0;position:relative}
+.rank li{display:grid;grid-template-columns:minmax(0,1fr) auto 64px;column-gap:8px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--border)}
+.rank .n{font-size:15px}
+.rank .n small{color:var(--muted);font-size:13px}
+.rank .v{font-size:18px;font-weight:800;font-variant-numeric:tabular-nums}
+.rank .g{font-size:13px;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.rank .b{grid-column:1/-1;height:10px;margin-top:6px;position:relative;background:var(--surface);border-radius:0 4px 4px 0}
+.rank .b i{display:block;height:100%;background:var(--accent-2);border-radius:0 4px 4px 0}
+.rank .b::after{content:"";position:absolute;top:-3px;bottom:-3px;left:var(--avg);border-left:2px dashed var(--muted)}
+.rank li.me .n,.rank li.me .v,.rank li.me .g{color:var(--accent);font-weight:800}
+.rank li.me .b i{background:var(--accent)}
+.legend{font-size:13px;color:var(--muted);margin:8px 0 0}
+.focus{list-style:none;margin:16px 0 0;padding:0}
+.focus li{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px;row-gap:2px;padding:14px 0;border-bottom:1px solid var(--border)}
+.fn{font-size:16px;font-weight:700}
+.fn small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.fa{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fa b{font-size:20px;font-weight:800}
+.fa span{display:block;font-size:13px;color:var(--muted)}
+.fd{grid-column:2;text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.fr{grid-column:1;grid-row:2;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.fr span{color:var(--muted)}
+.focus li.up .fd{color:var(--accent)}
+.focus li.down .fd{color:var(--down)}
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.compare div{background:var(--surface);border-radius:12px;padding:12px}
+.compare span{display:block;font-size:13px;color:var(--muted)}
+.compare b{font-size:20px;font-weight:800;font-variant-numeric:tabular-nums}
+.compare div.me b{color:var(--accent)}
+.note{background:var(--surface);border-radius:12px;padding:16px;margin-top:16px}
+.note p{margin:0}
+.note p+p{margin-top:8px}
+details{border-top:1px solid var(--border);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--border)}
+summary{cursor:pointer;font-weight:700;font-size:16px}
+.scroll{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--border);font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:400}
+td{text-align:right;white-space:nowrap}
+thead th,thead td{color:var(--muted)}
+tr.f th,tr.f td{font-weight:700;background:var(--surface)}
+.src{font-size:13px;color:var(--muted);padding-left:18px;overflow-wrap:anywhere}
+.small{font-size:13px;color:var(--muted);margin:8px 0 0}
+@media(max-width:420px){.kpi b{font-size:22px}.compare b{font-size:18px}h1{font-size:24px}}
+</style>
+<main>
+<h1>수시2차 지원자 +18.7% 증가,<br>경쟁률은 부울경 평균 위</h1>
+<p class="sub">부산과학기술대학교 · 2027학년도 수시2차 최종 · 정원내 · 2026년 11월 27일 집계</p>
+<p class="lead">155명 모집에 <b>2,397명</b>이 지원해 <b>15.46 : 1</b>입니다. 전년(160명 모집, 2,019명 지원) 12.62 : 1보다 올랐고, 부울경제 19개 전문대 평균 14.77 : 1보다 높습니다.</p>
+
+<div class="kpi">
+  <div><span>경쟁률</span><b>15.46</b><small>전년 12.62</small></div>
+  <div><span>지원자</span><b>2,397</b><small>+378명 (+18.7%)</small></div>
+  <div><span>광고 5개 학과</span><b>445</b><small>+32명 (+7.7%)</small></div>
+</div>
+
+<h2>부울경 전문대 순위</h2>
+<p class="sub">2027 수시2차 결과를 공개한 8곳 · 경쟁률 순 · 오른쪽은 지원자 증감률</p>
+<ul class="rank" style="--avg:29.9%"><li class=""><span class="n">울산과학대 <small>울산</small></span><span class="v">49.43</span><span class="g">+41.1%</span><span class="b"><i style="width:100.0%"></i></span></li><li class=""><span class="n">춘해보건대 <small>울산</small></span><span class="v">41.34</span><span class="g">+5.2%</span><span class="b"><i style="width:83.6%"></i></span></li><li class=""><span class="n">연암공과대 * <small>경남</small></span><span class="v">37.08</span><span class="g">+51.1%</span><span class="b"><i style="width:75.0%"></i></span></li><li class=""><span class="n">한국승강기대 * <small>경남</small></span><span class="v">27.80</span><span class="g">–</span><span class="b"><i style="width:56.2%"></i></span></li><li class=""><span class="n">부산보건대 * <small>부산</small></span><span class="v">23.28</span><span class="g">+14.1%</span><span class="b"><i style="width:47.1%"></i></span></li><li class=""><span class="n">동의과학대 <small>부산</small></span><span class="v">22.34</span><span class="g">+16.6%</span><span class="b"><i style="width:45.2%"></i></span></li><li class="me"><span class="n">부산과학기술대 <small>부산</small></span><span class="v">15.46</span><span class="g">+18.7%</span><span class="b"><i style="width:31.3%"></i></span></li><li class=""><span class="n">거제대 <small>경남</small></span><span class="v">13.28</span><span class="g">+16.7%</span><span class="b"><i style="width:26.9%"></i></span></li></ul>
+<p class="legend">점선 = 부울경제 19개교 평균 14.77 : 1 · 울산과학대 제외 평균 12.79 : 1 · * 학과별 경쟁률 × 모집인원으로 계산</p>
+<div class="note">
+  <p>경쟁률은 8곳 중 <b>7위</b>로 보건·공학 계열 학교보다 낮습니다.</p>
+  <p>지원자 증가율은 두 해를 비교할 수 있는 7곳 중 <b>3위</b>입니다.</p>
+</div>
+
+<h2>광고 학과 결과</h2>
+<p class="sub">치위생 · 치기공 · 안경광학 · 장례행정복지 · 플로리스트 — 정원내 지원자</p>
+<ul class="focus"><li class="up"><div class="fn">플로리스트과<small>모집 20→13명</small></div><div class="fa"><b>56</b>명 <span>전년 30</span></div><div class="fd">+26</div><div class="fr">경쟁률 4.31 <span>← 1.50</span></div></li><li class="up"><div class="fn">치위생과<small>모집 4명</small></div><div class="fa"><b>222</b>명 <span>전년 216</span></div><div class="fd">+6</div><div class="fr">경쟁률 55.50 <span>← 54.00</span></div></li><li class="up"><div class="fn">치기공학과<small>모집 7→4명</small></div><div class="fa"><b>86</b>명 <span>전년 84</span></div><div class="fd">+2</div><div class="fr">경쟁률 21.50 <span>← 12.00</span></div></li><li class="up"><div class="fn">장례행정복지과<small>모집 4→8명</small></div><div class="fa"><b>38</b>명 <span>전년 36</span></div><div class="fd">+2</div><div class="fr">경쟁률 4.75 <span>← 9.00</span></div></li><li class="down"><div class="fn">안경광학과<small>모집 2명</small></div><div class="fa"><b>43</b>명 <span>전년 47</span></div><div class="fd">-4</div><div class="fr">경쟁률 21.50 <span>← 23.50</span></div></li></ul>
+<div class="compare">
+  <div><span>광고 5개 학과</span><b>+7.7%</b></div>
+  <div class="me"><span>학교 전체</span><b>+18.7%</b></div>
+  <div><span>그 외 학과</span><b>+21.5%</b></div>
+</div>
+
+<h2>자세히</h2>
+<details>
+  <summary>전체 학과 지원자</summary>
+  <div class="scroll"><table>
+    <thead><tr><th>학과</th><td>2026</td><td>2027</td><td>경쟁률</td><td>증감</td></tr></thead>
+    <tbody><tr><th>사회복지과</th><td>20</td><td>88</td><td>12.6</td><td>+68</td></tr><tr><th>전기공학과</th><td>69</td><td>125</td><td>62.5</td><td>+56</td></tr><tr><th>기계과</th><td>58</td><td>102</td><td>51.0</td><td>+44</td></tr><tr><th>자동차과</th><td>49</td><td>91</td><td>22.8</td><td>+42</td></tr><tr><th>재가복지경영과</th><td>39</td><td>69</td><td>13.8</td><td>+30</td></tr><tr class="f"><th>플로리스트과</th><td>30</td><td>56</td><td>4.3</td><td>+26</td></tr><tr><th>사회복지상담과</th><td>64</td><td>89</td><td>9.9</td><td>+25</td></tr><tr><th>스마트농업치유복지과</th><td>19</td><td>42</td><td>7.0</td><td>+23</td></tr><tr><th>재활운동건강과</th><td>108</td><td>129</td><td>25.8</td><td>+21</td></tr><tr><th>경찰행정과</th><td>77</td><td>95</td><td>47.5</td><td>+18</td></tr><tr><th>간호학과</th><td>520</td><td>535</td><td>44.6</td><td>+15</td></tr><tr><th>파크골프지도과</th><td>42</td><td>57</td><td>14.2</td><td>+15</td></tr><tr><th>컴퓨터·디지털미디어과</th><td>41</td><td>56</td><td>28.0</td><td>+15</td></tr><tr><th>안전보건학과</th><td>7</td><td>20</td><td>10.0</td><td>+13</td></tr><tr><th>문화예술복지과</th><td>28</td><td>35</td><td>3.5</td><td>+7</td></tr><tr><th>노인보건복지과</th><td>5</td><td>12</td><td>2.0</td><td>+7</td></tr><tr class="f"><th>치위생과</th><td>216</td><td>222</td><td>55.5</td><td>+6</td></tr><tr><th>풍수명리복지과</th><td>51</td><td>56</td><td>7.0</td><td>+5</td></tr><tr><th>생활도예과</th><td>44</td><td>49</td><td>5.4</td><td>+5</td></tr><tr><th>K-뷰티과</th><td>63</td><td>67</td><td>33.5</td><td>+4</td></tr><tr class="f"><th>치기공학과</th><td>84</td><td>86</td><td>21.5</td><td>+2</td></tr><tr class="f"><th>장례행정복지과</th><td>36</td><td>38</td><td>4.8</td><td>+2</td></tr><tr><th>건설디자인과</th><td>–</td><td>7</td><td>3.5</td><td>신설</td></tr><tr><th>시니어연기모델과</th><td>12</td><td>12</td><td>2.4</td><td>+0</td></tr><tr><th>생활조형디자인과</th><td>21</td><td>19</td><td>4.8</td><td>-2</td></tr><tr class="f"><th>안경광학과</th><td>47</td><td>43</td><td>21.5</td><td>-4</td></tr><tr><th>사회적경제복지과</th><td>44</td><td>36</td><td>5.1</td><td>-8</td></tr><tr><th>바리스타&amp;디저트창업과</th><td>65</td><td>55</td><td>11.0</td><td>-10</td></tr><tr><th>유아교육과</th><td>74</td><td>62</td><td>31.0</td><td>-12</td></tr><tr><th>펫&amp;헤어뷰티과</th><td>61</td><td>44</td><td>22.0</td><td>-17</td></tr></tbody>
+  </table></div>
+  <p class="small">굵은 줄 = 광고 학과</p>
+</details>
+<details>
+  <summary>2027 결과 미공개 학교</summary>
+  <div class="scroll"><table>
+    <thead><tr><th>2026만 공개</th><td>2026 지원</td><td>경쟁률</td></tr></thead>
+    <tbody><tr><th>경남정보대</th><td>3,949</td><td>15.92</td></tr><tr><th>대동대</th><td>821</td><td>19.09</td></tr><tr><th>부산여자대</th><td>543</td><td>12.34</td></tr><tr><th>진주보건대</th><td>425</td><td>6.25</td></tr></tbody>
+  </table></div>
+  <p class="small">결과 없음: 마산대 · 김해대 · 동원과학기술대 · 창원문성대 · 대동대 · 경남정보대 · 부산경상대</p>
+  <p class="small">비교 제외: 부산예술대(신입생 모집 중단·2027. 2. 폐교) · 경남도립거창대·남해대(2026. 3. 국립창원대 통합, 수시2차 없음)</p>
+</details>
+<details>
+  <summary>출처</summary>
+  <ul class="src">
+    <li>부산과학기술대 입학처 지원률 현황(최종) — https://ipsi.bist.ac.kr/ipsi/board/view.php?board_id=ipsirate&amp;menu=105&amp;no=37</li>
+    <li>거제대 — https://enter.koje.ac.kr/enter/competitionrate</li><li>동의과학대 — https://www.dit.ac.kr/ipsi/index.php?pCode=ipsiresult01&amp;mode=view&amp;idx=10158 (2026: idx=9404)</li><li>울산과학대 — https://www.newsis.com/view/NISX20261126_0003884560</li><li>춘해보건대 — https://www.newsis.com/view/NISX20261127_0003886117 (2026: https://ipsiw.ch.ac.kr/page/sub04/sub01.php)</li><li>연암공과대 — https://enter.yc.ac.kr/enter/susi2-rate.do (2026: susi2-result-in.do)</li><li>한국승강기대 — https://hs.klc.ac.kr/extAuth/check/checkCompetition</li><li>부산보건대 — https://ipsi.bhu.ac.kr/ipsi/boardview/2/326 (2026: /boardview/2/319)</li><li>경남정보대 — https://iphak.kit.ac.kr/occasional/status (2026 id=165329)</li><li>대동대 — https://ipsi.daedong.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN086&amp;mode=view&amp;mgr_seq=27&amp;board_seq=105842</li><li>부산여자대 — https://www.bwc.ac.kr/ipsi/sub05/nnum_chk.asp?inum=439&amp;b_type=M61</li><li>진주보건대 — https://ibsi.jhc.ac.kr/S04/S004_05_2026.aspx</li>
+    <li>부울경제 19개 전문대 합계 — https://news.unn.net/news/articleView.html?idxno=601497</li>
+  </ul>
+</details>
+</main>
+</body></html>
